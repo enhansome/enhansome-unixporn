@@ -1,7 +1,7 @@
 {
   "items": [],
   "metadata": {
-    "last_updated": "2026-11-21T07:34:14.891Z",
+    "last_updated": "2026-11-22T07:16:26.077Z",
     "original_repository_info": {
       "archived": false,
       "description": "The collection of dotfiles from r/unixporn.",
@@ -13,7 +13,7 @@
       "open_issues": 0,
       "owner": "0PandaDEV",
       "repo": "awesome-unixporn",
-      "stars": 60,
+      "stars": 61,
       "topics": [
         "awesome",
         "awesome-list",
